@@ -1,16 +1,38 @@
-## Hi there 👋
+Hii, I'm Harsh yadav! 👋
 
-<!--
-**Haarav0609/Haarav0609** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | SQL | Python | Power BI | Advanced Excel
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Analyst with a BBA degree from United Institute of Management. I am passionate about working with data, solving analytical problems, discovering patterns, and transforming raw data into meaningful business insights.
+
+🛠️ Technical Skills
+
+- SQL: Data extraction, filtering, joins, subqueries, aggregate functions, window functions and data analysis.
+- Python: NumPy, Pandas, data manipulation and data visualization.
+- Power BI: Interactive dashboards, DAX, data modeling and business reporting.
+- Excel: Pivot Tables, Pivot Charts, VLOOKUP, XLOOKUP, HLOOKUP and advanced formulas.
+
+📊 My Projects
+
+- SQL Projects: Employee Data Analysis and Employee Management Analysis.
+- Python Projects: Anime Data Analysis using NumPy and Pandas.
+- Power BI Projects: Super Store Sales Dashboard and Forecasting.
+- Excel Projects: Sales Analysis Dashboard.
+
+🎯 Currently Learning
+
+- Advanced SQL and Python
+- Data Visualization
+- Business Intelligence
+- Statistical Analysis
+- Business Analytics
+
+🌐 Connect With Me
+
+- GitHub: https://github.com/Haarav0609
+- Portfolio: Explore my Data Analytics projects in my repositories.
+
+---
+
+Thank you for visiting my profile!
